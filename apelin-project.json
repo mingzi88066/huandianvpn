@@ -105,8 +105,8 @@
   "package": {
     "id": "local.apelin.tthd-vpn-bypass",
     "name": "TTHD VPN Bypass",
-    "version": "1.0.0",
-    "description": "Hides VPN and proxy usage from the TTHD app (com.chinatower.towerEle) so it works over a VPN.",
+    "version": "1.0.1",
+    "description": "铁塔换电（com.chinatower.towerEle）VPN 检测屏蔽：隐藏 VPN 与代理使用痕迹，让换电 app 在开着 VPN 时正常使用（含地图加载）。",
     "icon": "https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png",
     "author": "mingzi88066",
     "section": "Tweaks",
